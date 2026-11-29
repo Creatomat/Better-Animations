@@ -1,0 +1,103 @@
+{
+  "texture": "",
+  "textureSize": [
+    64,
+    64
+  ],
+  "shadow_size": 1.0,
+  "models": [
+    {
+      "texture": "",
+      "textureSize": [
+        64,
+        32
+      ],
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        -2.0
+      ],
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorTexture": "",
+      "boxes": [
+        {
+          "textureOffset": [
+            0,
+            0
+          ],
+          "uvDown": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "uvUp": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "uvFront": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "uvBack": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "uvLeft": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "uvRight": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "coordinates": [
+            -5.0,
+            8.0,
+            1.0,
+            10.0,
+            16.0,
+            1.0
+          ],
+          "sizeAdd": 0.0,
+          "sizeAddX": 0.0,
+          "sizeAddY": 0.0,
+          "sizeAddZ": 0.0
+        }
+      ],
+      "submodels": [],
+      "baseId": "",
+      "model": "",
+      "id": "cape",
+      "part": "cape",
+      "attach": false,
+      "scale": 1.0,
+      "animations": [
+        {
+          "var.is_crouching": "if(is_sneaking, 1, 0)",
+          "var.idle_rate": "-sin(time * 0.075) * 0.3"
+        },
+        {
+          "cape.tz": "if(var.is_crouching == 1, 0, if(limb_speed > 0.05 && !is_swimming, limb_speed * -1.25 * move_forward, 0) + if(hurt_time == 10, 0, hurt_time * 0.05)) + 2",
+          "cape.ty": "if(limb_speed > 0.05 && !is_swimming && var.is_crouching == 0, if(is_on_ground, sin(limb_swing) * limb_speed * 0.9, cape.ty), var.idle_rate + body.ty)",
+          "cape.rx": "cape.rx + torad(hurt_time * -5)"
+        }
+      ]
+    }
+  ]
+}
