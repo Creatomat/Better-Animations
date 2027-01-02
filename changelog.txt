@@ -1,12 +1,6 @@
-Complete code rewrite and reanimation:
-- New jumping animation (with landing and creative support)
-- New walking animation
-- Rewrote swimming animation
-- Fixed inconsistencies in elytra and cape animations (synced with the player body)
-- Fixed leaning forward when running backward
-- Updated creative flight pose
-- Reorganized animation code into cleaner, variable based code
-- Fixed missing facial expressions on the classic player model
-
-To fix in next version:
-- Fix cape animations clipping or looking odd
+New walking animation and much more!
+- Completely new walking and running animation that feels much more dynamic than what was there before
+- Refined falling, jumping and creative mode flying by merging them into a single animation
+- Fixed issues with cape clipping
+- Brought back old floating in water animation
+- Fixed certain issues with arm swing

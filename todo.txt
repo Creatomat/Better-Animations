@@ -1,1 +1,0 @@
-Fix cape animations clipping or looking odd
